@@ -1177,10 +1177,20 @@ const schemes = [
       category: "🌾 किसान योजनाएं"
     },
     {
-      name: "मुख्यमंत्री चिरंजीवी स्वास्थ्य बीमा (Rajasthan)",
+      name: "स्वैच्छिक भार वृद्धि घोषणा योजना-2026 (Rajasthan)",
+      emoji: "⚡",
+      ministry: "राजस्थान सरकार — नई (31 दिसंबर 2026 तक)",
+      benefit: "कृषि बिजली भार बिना पेनल्टी बढ़वाएं; ट्रांसफार्मर/लाइन/सब-स्टेशन का खर्च बिजली कंपनी उठाएगी",
+      difficulty: "आसान",
+      url: "rajasthan-sarkari-yojana.html",
+      check: a => a.state === 'राजस्थान' && a.occupation === 'farmer',
+      category: "🌾 किसान योजनाएं"
+    },
+    {
+      name: "मुख्यमंत्री आयुष्मान आरोग्य — MAA योजना (Rajasthan)",
       emoji: "🏥",
-      ministry: "राजस्थान सरकार",
-      benefit: "₹25 लाख तक मुफ़्त इलाज — राजस्थान के सभी परिवारों के लिए",
+      ministry: "राजस्थान सरकार (पहले चिरंजीवी योजना)",
+      benefit: "₹25 लाख तक सालाना कैशलेस इलाज — पात्र परिवारों को (जन आधार e-KYC ज़रूरी)",
       difficulty: "आसान",
       url: "rajasthan-sarkari-yojana.html",
       check: a => a.state === 'राजस्थान',

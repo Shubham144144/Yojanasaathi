@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yojanasathee.in.net/sitemap.xml
+Sitemap: https://yojanasathee.in.net/sitemap-main.xml

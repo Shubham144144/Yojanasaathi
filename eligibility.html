@@ -1632,6 +1632,16 @@ const schemes = [
       category: "👩 महिला एवं बाल योजनाएं"
     },
     {
+      name: "CM कमल योजना (UP)",
+      emoji: "🪷",
+      ministry: "उत्तर प्रदेश सरकार — नई (दिसंबर 2026)",
+      benefit: "₹20,000 दो किस्तों में (₹10,000 + ₹10,000) — 18–60 वर्ष की पात्र महिलाओं को; ₹10 लाख तक ब्याजमुक्त ऋण प्रस्तावित",
+      difficulty: "मध्यम",
+      url: "cm-kamal-yojana.html",
+      check: a => a.state === 'उत्तर प्रदेश' && a.gender === 'female' && parseInt(a.age) >= 18 && parseInt(a.age) <= 60,
+      category: "👩 महिला एवं बाल योजनाएं"
+    },
+    {
       name: "मुख्यमंत्री मावां-धीयां सत्कार योजना (Punjab)",
       emoji: "👩",
       ministry: "पंजाब सरकार — नई (2026)",
